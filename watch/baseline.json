@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04 07:08 KST",
+  "checked_at": "2026-12-04 20:33 KST",
   "targets": {
     "mirae_irp": {
       "rates": [
@@ -22,7 +22,7 @@
         0.28,
         0.3
       ],
-      "checked_at": "2026-12-04 07:08 KST"
+      "checked_at": "2026-12-04 20:33 KST"
     },
     "hana_irp": {
       "rates": [
@@ -43,7 +43,7 @@
         0.275,
         0.3
       ],
-      "checked_at": "2026-12-04 07:08 KST"
+      "checked_at": "2026-12-04 20:33 KST"
     },
     "namuh_fee": {
       "rates": [
@@ -186,13 +186,13 @@
         0.499733,
         0.5,
         0.534,
-        0.7
+        0.8
       ],
-      "checked_at": "2026-12-04 07:08 KST"
+      "checked_at": "2026-12-04 20:33 KST"
     },
     "daishin_fee": {
       "rates": [],
-      "checked_at": "2026-12-04 07:08 KST"
+      "checked_at": "2026-12-04 20:33 KST"
     },
     "kakaopay_fee": {
       "rates": [
@@ -205,7 +205,7 @@
         0.2,
         0.49
       ],
-      "checked_at": "2026-12-04 07:08 KST"
+      "checked_at": "2026-12-04 20:33 KST"
     },
     "kis_fee": {
       "rates": [
