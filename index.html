@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="https://ttokjaetv.github.io/textsize-v1.js"></script>
 <title>증권사 절세계좌 수수료 비교표 · 똑재TV</title>
 <meta name="description" content="국내 13개 증권사의 중개형 ISA·연금저축·IRP 수수료를 공식 공시 기준으로 한 표에 정리했습니다. IRP 운용관리·자산관리 수수료와 면제 조건, 계좌별 세제 한도까지 함께 확인하세요.">
 <link rel="canonical" href="https://ttokjaetv.github.io/tax-account-compare/">
@@ -1765,7 +1766,7 @@ function placeUnits(){
     if (inp.value === '' || !inp.offsetWidth || inp.scrollWidth > inp.clientWidth + 1) { tag.style.visibility = 'hidden'; return; }
     ['fontFamily', 'fontSize', 'fontWeight', 'fontVariantNumeric', 'letterSpacing'].forEach(function(k){ unitMeasure.style[k] = cs[k]; });
     unitMeasure.textContent = inp.value;
-    var w = unitMeasure.getBoundingClientRect().width;
+    var w = unitMeasure.offsetWidth;   // CSS px (글씨 크기 확대에 안 흔들림)
     var left = parseFloat(cs.paddingLeft) + parseFloat(cs.borderLeftWidth) + w + 4 - inp.scrollLeft;
     tag.style.left = Math.round(left) + 'px';
     tag.style.fontSize = cs.fontSize;
