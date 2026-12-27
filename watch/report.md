@@ -1,9 +1,10 @@
 ## 수집 실패
 
 - 미래에셋 퇴직연금 운용/자산관리 수수료 — fetch failed
-- 하나증권 퇴직연금 운용·자산관리 수수료 — fetch failed
 - NH나무 수수료 (ISA 우대율 포함) — fetch failed
 - 삼성증권 업무·상품 수수료 — HTTP 410
+- 신한투자증권 수수료 안내 — fetch failed
+- 대신증권 온라인 수수료 — fetch failed
 - 한국투자증권 위탁수수료 — fetch failed
 
 > 실패한 대상은 이전 값을 유지했습니다. 반복되면 URL이 바뀐 것일 수 있습니다.
